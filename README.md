@@ -9,75 +9,99 @@ not seen before and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 10:19 UTC
+## Latest list — 2026-12-20 11:22 UTC
 
-New modules first seen between 2026-12-20 09:22 UTC and 2026-12-20 10:19 UTC.
+New modules first seen between 2026-12-20 10:19 UTC and 2026-12-20 11:22 UTC.
 
-[Full CSV](data/new-modules-2026-12-20T10-19-28-592954Z.csv)
+[Full CSV](data/new-modules-2026-12-20T11-22-07-232375Z.csv)
 
 | First seen (UTC) | Module | Version |
 | :--------------- | :----- | :------ |
-| 2026-12-20 09:22:19 | [github.com/nedpals/pbssr](https://pkg.go.dev/github.com/nedpals/pbssr@v0.1.0) | v0.1.0 |
-| 2026-12-20 09:23:30 | [github.com/rhuss/aprofile](https://pkg.go.dev/github.com/rhuss/aprofile@v0.2.0) | v0.2.0 |
-| 2026-12-20 09:23:35 | [github.com/OctaYus/FalconHunter](https://pkg.go.dev/github.com/OctaYus/FalconHunter@v0.0.0-20261219232914-7cad379a9017) | v0.0.0-20261219232914-7cad379a9017 |
-| 2026-12-20 09:23:56 | [github.com/asciimoth/almagest](https://pkg.go.dev/github.com/asciimoth/almagest@v0.3.0) | v0.3.0 |
-| 2026-12-20 09:24:10 | [github.com/octayus/falconhunter](https://pkg.go.dev/github.com/octayus/falconhunter@v0.0.0-20261219232914-7cad379a9017) | v0.0.0-20261219232914-7cad379a9017 |
-| 2026-12-20 09:24:24 | [github.com/fabiante/swaggerui/v2](https://pkg.go.dev/github.com/fabiante/swaggerui/v2@v2.0.0-pre.2) | v2.0.0-pre.2 |
-| 2026-12-20 09:24:55 | [github.com/Ishanoshada/Sinha-GoLang](https://pkg.go.dev/github.com/Ishanoshada/Sinha-GoLang@v1.2.0) | v1.2.0 |
-| 2026-12-20 09:25:07 | [github.com/segmentio/topicctl](https://pkg.go.dev/github.com/segmentio/topicctl@v0.0.0-20200811220219-954e9a9b8fd7) | v0.0.0-20200811220219-954e9a9b8fd7 |
-| 2026-12-20 09:25:16 | [github.com/ishanoshada/sinha-golang](https://pkg.go.dev/github.com/ishanoshada/sinha-golang@v1.2.0) | v1.2.0 |
-| 2026-12-20 09:26:14 | [github.com/astrivin/tsubasa](https://pkg.go.dev/github.com/astrivin/tsubasa@v0.0.0-20261220084155-15c4038ee24b) | v0.0.0-20261220084155-15c4038ee24b |
-| 2026-12-20 09:26:26 | [github.com/gotracker/playback](https://pkg.go.dev/github.com/gotracker/playback@v1.6.1) | v1.6.1 |
-| 2026-12-20 09:28:40 | [github.com/looksmm/AxottleV2-engine](https://pkg.go.dev/github.com/looksmm/AxottleV2-engine@v0.0.0-20261220092628-22619df2647f) | v0.0.0-20261220092628-22619df2647f |
-| 2026-12-20 09:29:23 | [github.com/looksmm/axottlev2-engine](https://pkg.go.dev/github.com/looksmm/axottlev2-engine@v0.0.0-20261220092628-22619df2647f) | v0.0.0-20261220092628-22619df2647f |
-| 2026-12-20 09:29:31 | [github.com/DriteStudio/drite-cli](https://pkg.go.dev/github.com/DriteStudio/drite-cli@v0.0.0-20261220091935-27e6bf269afc) | v0.0.0-20261220091935-27e6bf269afc |
-| 2026-12-20 09:29:53 | [github.com/kbind-dev/kbind/v2](https://pkg.go.dev/github.com/kbind-dev/kbind/v2@v2.0.0) | v2.0.0 |
-| 2026-12-20 09:30:18 | [github.com/dappcore/go-inference](https://pkg.go.dev/github.com/dappcore/go-inference@v0.0.0-20260425050916-ee45aa4179fd) | v0.0.0-20260425050916-ee45aa4179fd |
-| 2026-12-20 09:30:24 | [github.com/dritestudio/drite-cli](https://pkg.go.dev/github.com/dritestudio/drite-cli@v0.0.0-20261220091935-27e6bf269afc) | v0.0.0-20261220091935-27e6bf269afc |
-| 2026-12-20 09:32:42 | [github.com/codegen-sh/cody](https://pkg.go.dev/github.com/codegen-sh/cody@v0.0.0-20250403225554-21cae0914cd3) | v0.0.0-20250403225554-21cae0914cd3 |
-| 2026-12-20 09:35:14 | [github.com/kardolus/chatgpt-cli](https://pkg.go.dev/github.com/kardolus/chatgpt-cli@v1.12.0) | v1.12.0 |
-| 2026-12-20 09:37:34 | [github.com/libr-forum/libr/core/db](https://pkg.go.dev/github.com/libr-forum/libr/core/db@v0.0.0-20261219163223-bf75013a7572) | v0.0.0-20261219163223-bf75013a7572 |
-| 2026-12-20 09:42:15 | [github.com/qmaru/qdb](https://pkg.go.dev/github.com/qmaru/qdb@v1.10.0) | v1.10.0 |
-| 2026-12-20 09:42:34 | [github.com/stubbedev/phpkit](https://pkg.go.dev/github.com/stubbedev/phpkit@v0.0.0-20261220092807-8db0e7f0252f) | v0.0.0-20261220092807-8db0e7f0252f |
-| 2026-12-20 09:44:16 | [github.com/looksmm/AxottleV2-web](https://pkg.go.dev/github.com/looksmm/AxottleV2-web@v0.0.0-20261220094401-0b18d2bf46ac) | v0.0.0-20261220094401-0b18d2bf46ac |
-| 2026-12-20 09:44:17 | [github.com/kochavalabs/mazzaroth-xdr](https://pkg.go.dev/github.com/kochavalabs/mazzaroth-xdr@v0.0.0-20190926222209-ccab3c7c3752) | v0.0.0-20190926222209-ccab3c7c3752 |
-| 2026-12-20 09:44:37 | [github.com/looksmm/axottlev2-web](https://pkg.go.dev/github.com/looksmm/axottlev2-web@v0.0.0-20261220094401-0b18d2bf46ac) | v0.0.0-20261220094401-0b18d2bf46ac |
-| 2026-12-20 09:45:43 | [github.com/a1exv1/go-platform-httpserver](https://pkg.go.dev/github.com/a1exv1/go-platform-httpserver@v0.1.1-0.20261220094437-458b9bf789e8) | v0.1.1-0.20261220094437-458b9bf789e8 |
-| 2026-12-20 09:47:03 | [github.com/okteto/catalog/api](https://pkg.go.dev/github.com/okteto/catalog/api@v0.0.0-20261215082516-4f8850423d7e) | v0.0.0-20261215082516-4f8850423d7e |
-| 2026-12-20 09:47:10 | [github.com/sjawhar/nats-server/v2](https://pkg.go.dev/github.com/sjawhar/nats-server/v2@v2.0.0-20261220080139-aa03a259eddf) | v2.0.0-20261220080139-aa03a259eddf |
-| 2026-12-20 09:47:20 | [github.com/okteto/pipeline-getting-started](https://pkg.go.dev/github.com/okteto/pipeline-getting-started@v0.0.0-20261215082745-9626ee74c821) | v0.0.0-20261215082745-9626ee74c821 |
-| 2026-12-20 09:47:21 | [github.com/okteto/pipeline-with-terraform/pub](https://pkg.go.dev/github.com/okteto/pipeline-with-terraform/pub@v0.0.0-20261215082755-7958d787d75b) | v0.0.0-20261215082755-7958d787d75b |
-| 2026-12-20 09:47:35 | [github.com/antchain-openapi-sdk-go/dtaiagt/v4](https://pkg.go.dev/github.com/antchain-openapi-sdk-go/dtaiagt/v4@v4.2.0) | v4.2.0 |
-| 2026-12-20 09:49:06 | [github.com/gofr-dev/gofr/pkg/gofr/datasource/pgx](https://pkg.go.dev/github.com/gofr-dev/gofr/pkg/gofr/datasource/pgx@v0.1.0) | v0.1.0 |
-| 2026-12-20 09:49:34 | [github.com/XTLs/xray-core](https://pkg.go.dev/github.com/XTLs/xray-core@v1.260327.0) | v1.260327.0 |
-| 2026-12-20 09:52:21 | [github.com/WayneNani/symbolon](https://pkg.go.dev/github.com/WayneNani/symbolon@v0.1.1) | v0.1.1 |
-| 2026-12-20 09:53:09 | [github.com/waynenani/symbolon](https://pkg.go.dev/github.com/waynenani/symbolon@v0.1.1) | v0.1.1 |
-| 2026-12-20 09:53:21 | [github.com/soe1hom-arch/lucky-arch](https://pkg.go.dev/github.com/soe1hom-arch/lucky-arch@v0.1.3) | v0.1.3 |
-| 2026-12-20 09:59:55 | [github.com/vrischmann/go-metrics-influxdb](https://pkg.go.dev/github.com/vrischmann/go-metrics-influxdb@v0.0.0-20150820225420-0ce9576b7cbb) | v0.0.0-20150820225420-0ce9576b7cbb |
-| 2026-12-20 10:00:49 | [github.com/rceman/xterm-go](https://pkg.go.dev/github.com/rceman/xterm-go@v0.0.0-20261219150134-8ed09becf60b) | v0.0.0-20261219150134-8ed09becf60b |
-| 2026-12-20 10:00:59 | [github.com/xleotranx/hako](https://pkg.go.dev/github.com/xleotranx/hako@v0.0.0-20261217085717-1c52aa9c0728) | v0.0.0-20261217085717-1c52aa9c0728 |
-| 2026-12-20 10:01:07 | [github.com/trondhindenes/autoversion](https://pkg.go.dev/github.com/trondhindenes/autoversion@v1.0.60) | v1.0.60 |
-| 2026-12-20 10:01:08 | [github.com/bernardofernandezz/tui-ebook-reader](https://pkg.go.dev/github.com/bernardofernandezz/tui-ebook-reader@v0.1.0) | v0.1.0 |
-| 2026-12-20 10:01:40 | [github.com/xbuyan/sharekit](https://pkg.go.dev/github.com/xbuyan/sharekit@v0.1.0) | v0.1.0 |
-| 2026-12-20 10:03:55 | [github.com/omertheroot/flagrep](https://pkg.go.dev/github.com/omertheroot/flagrep@v0.0.0-20261216191846-b05e7d673a4e) | v0.0.0-20261216191846-b05e7d673a4e |
-| 2026-12-20 10:04:21 | [github.com/apache/Answer](https://pkg.go.dev/github.com/apache/Answer@v1.7.1) | v1.7.1 |
-| 2026-12-20 10:06:33 | [gitlab.com/ephemeris/testcontainers-go-graphdb](https://pkg.go.dev/gitlab.com/ephemeris/testcontainers-go-graphdb@v0.1.0) | v0.1.0 |
-| 2026-12-20 10:06:51 | [github.com/Alex67895/chatlog](https://pkg.go.dev/github.com/Alex67895/chatlog@v0.0.0-20251020122124-0f76816aabc6) | v0.0.0-20251020122124-0f76816aabc6 |
-| 2026-12-20 10:06:52 | [github.com/Ellisata/iot-gateway/tsdb](https://pkg.go.dev/github.com/Ellisata/iot-gateway/tsdb@v0.1.1) | v0.1.1 |
-| 2026-12-20 10:07:18 | [github.com/ellisata/iot-gateway/tsdb](https://pkg.go.dev/github.com/ellisata/iot-gateway/tsdb@v0.1.1) | v0.1.1 |
-| 2026-12-20 10:07:20 | [github.com/alex67895/chatlog](https://pkg.go.dev/github.com/alex67895/chatlog@v0.0.0-20251020122124-0f76816aabc6) | v0.0.0-20251020122124-0f76816aabc6 |
-| 2026-12-20 10:10:35 | [github.com/lestrrat-go/httprc/v3](https://pkg.go.dev/github.com/lestrrat-go/httprc/v3@v3.0.7-0.20260815104001-e97f274eedd1) | v3.0.7-0.20260815104001-e97f274eedd1 |
-| 2026-12-20 10:11:48 | [github.com/OUDWins/zog](https://pkg.go.dev/github.com/OUDWins/zog@v0.24.0) | v0.24.0 |
-| 2026-12-20 10:12:53 | [github.com/omerfatihozdemir3866-cyber/tc-dogrula/go](https://pkg.go.dev/github.com/omerfatihozdemir3866-cyber/tc-dogrula/go@v1.0.0) | v1.0.0 |
-| 2026-12-20 10:14:39 | [github.com/abuft/go-news/storage](https://pkg.go.dev/github.com/abuft/go-news/storage@v0.0.1) | v0.0.1 |
-| 2026-12-20 10:15:51 | [github.com/prathameshor/gocache](https://pkg.go.dev/github.com/prathameshor/gocache@v0.0.0-20261220101451-308083f7eefa) | v0.0.0-20261220101451-308083f7eefa |
-| 2026-12-20 10:15:53 | [github.com/Mliviu79/birpc](https://pkg.go.dev/github.com/Mliviu79/birpc@v0.0.0-20261220101548-ccec163b51a4) | v0.0.0-20261220101548-ccec163b51a4 |
-| 2026-12-20 10:15:55 | [github.com/metacubex/wazero](https://pkg.go.dev/github.com/metacubex/wazero@v0.0.0-20261217195645-b15c98c172b5) | v0.0.0-20261217195645-b15c98c172b5 |
-| 2026-12-20 10:16:34 | [github.com/wmetcalf/blastbox](https://pkg.go.dev/github.com/wmetcalf/blastbox@v0.1.58) | v0.1.58 |
-| 2026-12-20 10:16:50 | [github.com/mliviu79/birpc](https://pkg.go.dev/github.com/mliviu79/birpc@v0.0.0-20261220101548-ccec163b51a4) | v0.0.0-20261220101548-ccec163b51a4 |
-| 2026-12-20 10:17:16 | [github.com/jbarnert/DockForge/backend](https://pkg.go.dev/github.com/jbarnert/DockForge/backend@v0.0.0-20261219172728-cb416f1952a5) | v0.0.0-20261219172728-cb416f1952a5 |
-| 2026-12-20 10:17:38 | [github.com/jbarnert/dockforge/backend](https://pkg.go.dev/github.com/jbarnert/dockforge/backend@v0.0.0-20261219172728-cb416f1952a5) | v0.0.0-20261219172728-cb416f1952a5 |
-| 2026-12-20 10:18:29 | [github.com/boris-w/magpie-lite](https://pkg.go.dev/github.com/boris-w/magpie-lite@v0.2.0) | v0.2.0 |
+| 2026-12-20 10:20:15 | [github.com/vertec-io/identity](https://pkg.go.dev/github.com/vertec-io/identity@v1.0.138-0.20261220101854-fb304433af24) | v1.0.138-0.20261220101854-fb304433af24 |
+| 2026-12-20 10:20:16 | [github.com/egoist/mygo-tsx](https://pkg.go.dev/github.com/egoist/mygo-tsx@v0.0.0-20261220093749-6f10f026489e) | v0.0.0-20261220093749-6f10f026489e |
+| 2026-12-20 10:21:33 | [github.com/mrmhthegreat/allauth-go](https://pkg.go.dev/github.com/mrmhthegreat/allauth-go@v0.1.1) | v0.1.1 |
+| 2026-12-20 10:21:34 | [github.com/little-forest/hasher](https://pkg.go.dev/github.com/little-forest/hasher@v0.2.0) | v0.2.0 |
+| 2026-12-20 10:21:43 | [github.com/oriumgames/spectrum-df](https://pkg.go.dev/github.com/oriumgames/spectrum-df@v0.0.0-20261220075625-ac7f1a006e64) | v0.0.0-20261220075625-ac7f1a006e64 |
+| 2026-12-20 10:22:51 | [github.com/fakeapate/mullvadproxy](https://pkg.go.dev/github.com/fakeapate/mullvadproxy@v1.1.0) | v1.1.0 |
+| 2026-12-20 10:24:21 | [github.com/siikanen/gokrazy-azure/kernel](https://pkg.go.dev/github.com/siikanen/gokrazy-azure/kernel@v0.1.0) | v0.1.0 |
+| 2026-12-20 10:24:43 | [github.com/siikanen/gokrazy-azure](https://pkg.go.dev/github.com/siikanen/gokrazy-azure@v0.1.0) | v0.1.0 |
+| 2026-12-20 10:26:18 | [github.com/andrejshapal/zabbix-operator](https://pkg.go.dev/github.com/andrejshapal/zabbix-operator@v0.0.0-20261205183200-68682111d36d) | v0.0.0-20261205183200-68682111d36d |
+| 2026-12-20 10:28:17 | [github.com/skuirrels/TradeRouter.Go/v2](https://pkg.go.dev/github.com/skuirrels/TradeRouter.Go/v2@v2.22.0) | v2.22.0 |
+| 2026-12-20 10:28:45 | [github.com/skuirrels/traderouter.go/v2](https://pkg.go.dev/github.com/skuirrels/traderouter.go/v2@v2.22.0) | v2.22.0 |
+| 2026-12-20 10:30:04 | [github.com/DataDog/go-Runtime-Metrics-Internal](https://pkg.go.dev/github.com/DataDog/go-Runtime-Metrics-Internal@v0.0.4-0.20250721125240-fdf1ef85b633) | v0.0.4-0.20250721125240-fdf1ef85b633 |
+| 2026-12-20 10:30:56 | [github.com/januaport/januaport-plugins/laufkern](https://pkg.go.dev/github.com/januaport/januaport-plugins/laufkern@v0.0.0-20261220093041-a75d7bc12e5b) | v0.0.0-20261220093041-a75d7bc12e5b |
+| 2026-12-20 10:31:05 | [github.com/szymonrychu/any-messages](https://pkg.go.dev/github.com/szymonrychu/any-messages@v0.0.0-20261220102742-6a9312e32038) | v0.0.0-20261220102742-6a9312e32038 |
+| 2026-12-20 10:32:01 | [gitee.com/TarsCloud/TarsGo](https://pkg.go.dev/gitee.com/TarsCloud/TarsGo@v1.4.7) | v1.4.7 |
+| 2026-12-20 10:36:07 | [github.com/subfinder/xurls](https://pkg.go.dev/github.com/subfinder/xurls@v0.0.0-20180704162119-f2e94e91ea2e) | v0.0.0-20180704162119-f2e94e91ea2e |
+| 2026-12-20 10:36:18 | [github.com/gowvp/go-zlmediakit](https://pkg.go.dev/github.com/gowvp/go-zlmediakit@v0.0.2) | v0.0.2 |
+| 2026-12-20 10:36:46 | [github.com/epistemer/auth/accesspg](https://pkg.go.dev/github.com/epistemer/auth/accesspg@v0.2.0) | v0.2.0 |
+| 2026-12-20 10:39:11 | [github.com/rimsky-yamatov/blanc](https://pkg.go.dev/github.com/rimsky-yamatov/blanc@v0.0.0-20261217090545-51e948e62d04) | v0.0.0-20261217090545-51e948e62d04 |
+| 2026-12-20 10:39:26 | [github.com/open-cloud-initiative/cli](https://pkg.go.dev/github.com/open-cloud-initiative/cli@v0.0.0-20261216040740-f0c3150ca2e2) | v0.0.0-20261216040740-f0c3150ca2e2 |
+| 2026-12-20 10:39:30 | [github.com/open-cloud-initiative/template-go](https://pkg.go.dev/github.com/open-cloud-initiative/template-go@v0.0.0-20261216040506-041addb679dd) | v0.0.0-20261216040506-041addb679dd |
+| 2026-12-20 10:41:40 | [github.com/samznd/layrgo/v2](https://pkg.go.dev/github.com/samznd/layrgo/v2@v2.0.0) | v2.0.0 |
+| 2026-12-20 10:42:08 | [github.com/kostiantyn-matsebora/agent-ops-operator/lib/commandbus](https://pkg.go.dev/github.com/kostiantyn-matsebora/agent-ops-operator/lib/commandbus@v0.0.1) | v0.0.1 |
+| 2026-12-20 10:43:24 | [github.com/rimsky-yamatov/dotmat](https://pkg.go.dev/github.com/rimsky-yamatov/dotmat@v0.0.0-20261216100515-11eaa9b65b96) | v0.0.0-20261216100515-11eaa9b65b96 |
+| 2026-12-20 10:43:57 | [github.com/lunasans/nexora-kit](https://pkg.go.dev/github.com/lunasans/nexora-kit@v0.1.0) | v0.1.0 |
+| 2026-12-20 10:44:38 | [github.com/ricardobranco777/tap2junit](https://pkg.go.dev/github.com/ricardobranco777/tap2junit@v0.1.0) | v0.1.0 |
+| 2026-12-20 10:45:19 | [github.com/ayuxsys/hacks/pgpipe](https://pkg.go.dev/github.com/ayuxsys/hacks/pgpipe@v0.1.0) | v0.1.0 |
+| 2026-12-20 10:49:28 | [github.com/osauer/canary/v4](https://pkg.go.dev/github.com/osauer/canary/v4@v4.0.0) | v4.0.0 |
+| 2026-12-20 10:50:44 | [github.com/openeverest/provider-example](https://pkg.go.dev/github.com/openeverest/provider-example@v0.0.0-20261219120812-6a8d42153c86) | v0.0.0-20261219120812-6a8d42153c86 |
+| 2026-12-20 10:51:31 | [github.com/IamDevTrivedi/Trimium-go/server](https://pkg.go.dev/github.com/IamDevTrivedi/Trimium-go/server@v0.0.0-20261220102848-9c1dd49191b1) | v0.0.0-20261220102848-9c1dd49191b1 |
+| 2026-12-20 10:52:46 | [github.com/Jguer/yay/v12](https://pkg.go.dev/github.com/Jguer/yay/v12@v12.5.8-0.20260512125552-ae3b25e98e7f) | v12.5.8-0.20260512125552-ae3b25e98e7f |
+| 2026-12-20 10:52:46 | [github.com/iamdevtrivedi/trimium-go/server](https://pkg.go.dev/github.com/iamdevtrivedi/trimium-go/server@v0.0.0-20261220102848-9c1dd49191b1) | v0.0.0-20261220102848-9c1dd49191b1 |
+| 2026-12-20 10:53:15 | [github.com/bitfield/script](https://pkg.go.dev/github.com/bitfield/script@v0.25.3) | v0.25.3 |
+| 2026-12-20 10:53:21 | [github.com/tnurhidayah24/golang-migration](https://pkg.go.dev/github.com/tnurhidayah24/golang-migration@v1.0.0) | v1.0.0 |
+| 2026-12-20 10:53:35 | [github.com/jguer/yay/v12](https://pkg.go.dev/github.com/jguer/yay/v12@v12.5.8-0.20260512125552-ae3b25e98e7f) | v12.5.8-0.20260512125552-ae3b25e98e7f |
+| 2026-12-20 10:55:04 | [github.com/a1exv1/go-platform-connect](https://pkg.go.dev/github.com/a1exv1/go-platform-connect@v0.0.0-20261220105331-eb6ec101552e) | v0.0.0-20261220105331-eb6ec101552e |
+| 2026-12-20 10:55:14 | [github.com/opengittr/kubeui](https://pkg.go.dev/github.com/opengittr/kubeui@v0.5.2) | v0.5.2 |
+| 2026-12-20 10:55:34 | [github.com/gusgordon/ignav-cli](https://pkg.go.dev/github.com/gusgordon/ignav-cli@v0.1.0) | v0.1.0 |
+| 2026-12-20 10:55:52 | [github.com/TicketsBot-cloud/archiverclient](https://pkg.go.dev/github.com/TicketsBot-cloud/archiverclient@v0.0.0-20261220104424-757158c45bdd) | v0.0.0-20261220104424-757158c45bdd |
+| 2026-12-20 10:55:57 | [go.vipengele.org/postgres](https://pkg.go.dev/go.vipengele.org/postgres@v0.1.1) | v0.1.1 |
+| 2026-12-20 10:56:12 | [github.com/Xgrin/Shoal](https://pkg.go.dev/github.com/Xgrin/Shoal@v0.0.0-20261220104046-51fdae56f385) | v0.0.0-20261220104046-51fdae56f385 |
+| 2026-12-20 10:56:43 | [github.com/ticketsbot-cloud/archiverclient](https://pkg.go.dev/github.com/ticketsbot-cloud/archiverclient@v0.0.0-20261220104424-757158c45bdd) | v0.0.0-20261220104424-757158c45bdd |
+| 2026-12-20 10:56:44 | [github.com/xgrin/shoal](https://pkg.go.dev/github.com/xgrin/shoal@v0.0.0-20261220104046-51fdae56f385) | v0.0.0-20261220104046-51fdae56f385 |
+| 2026-12-20 10:56:54 | [github.com/AgoraIO/tools/DynamicKey/AgoraDynamicKey/go/src](https://pkg.go.dev/github.com/AgoraIO/tools/DynamicKey/AgoraDynamicKey/go/src@v0.0.0-20261216090059-6887eab0ea04) | v0.0.0-20261216090059-6887eab0ea04 |
+| 2026-12-20 10:56:58 | [github.com/NightMachinery/Xray-link-json](https://pkg.go.dev/github.com/NightMachinery/Xray-link-json@v0.3.3) | v0.3.3 |
+| 2026-12-20 10:57:03 | [github.com/neflalabs/mayamcp/appliance](https://pkg.go.dev/github.com/neflalabs/mayamcp/appliance@v0.2.0) | v0.2.0 |
+| 2026-12-20 10:57:20 | [github.com/energygreek/wenshushu-go](https://pkg.go.dev/github.com/energygreek/wenshushu-go@v0.0.0-20261215034759-0e333ae311ae) | v0.0.0-20261215034759-0e333ae311ae |
+| 2026-12-20 10:57:41 | [github.com/NightMachinery/Xray-link-Json](https://pkg.go.dev/github.com/NightMachinery/Xray-link-Json@v0.3.3) | v0.3.3 |
+| 2026-12-20 10:58:50 | [github.com/XGrin/Shoal](https://pkg.go.dev/github.com/XGrin/Shoal@v0.0.0-20261220104046-51fdae56f385) | v0.0.0-20261220104046-51fdae56f385 |
+| 2026-12-20 11:00:06 | [github.com/hoansdz/autolang-compiler](https://pkg.go.dev/github.com/hoansdz/autolang-compiler@v0.0.0-20261220105952-f66db4bb2e7a) | v0.0.0-20261220105952-f66db4bb2e7a |
+| 2026-12-20 11:00:55 | [github.com/spatie/freek-dev-go](https://pkg.go.dev/github.com/spatie/freek-dev-go@v0.0.0-20261203152013-25342caaa759) | v0.0.0-20261203152013-25342caaa759 |
+| 2026-12-20 11:01:06 | [github.com/TheLabXHQ/jsift](https://pkg.go.dev/github.com/TheLabXHQ/jsift@v0.2.1) | v0.2.1 |
+| 2026-12-20 11:01:14 | [github.com/spatie/package-skeleton-go](https://pkg.go.dev/github.com/spatie/package-skeleton-go@v0.0.0-20261203091859-1718d8694e29) | v0.0.0-20261203091859-1718d8694e29 |
+| 2026-12-20 11:01:14 | [github.com/anaregdesign/flare](https://pkg.go.dev/github.com/anaregdesign/flare@v0.1.1) | v0.1.1 |
+| 2026-12-20 11:03:04 | [github.com/monstercameron/GoWebFrameWire](https://pkg.go.dev/github.com/monstercameron/GoWebFrameWire@v0.0.0-20261220110236-5a6c627824f2) | v0.0.0-20261220110236-5a6c627824f2 |
+| 2026-12-20 11:04:02 | [github.com/monstercameron/gowebframewire](https://pkg.go.dev/github.com/monstercameron/gowebframewire@v0.0.0-20261220110236-5a6c627824f2) | v0.0.0-20261220110236-5a6c627824f2 |
+| 2026-12-20 11:04:03 | [github.com/quanttide/quanttide-operation-toolkit/packages/go](https://pkg.go.dev/github.com/quanttide/quanttide-operation-toolkit/packages/go@v0.1.0) | v0.1.0 |
+| 2026-12-20 11:05:52 | [github.com/haradakashiwa/mygo](https://pkg.go.dev/github.com/haradakashiwa/mygo@v0.0.0-20261220110428-206693b28cf8) | v0.0.0-20261220110428-206693b28cf8 |
+| 2026-12-20 11:06:29 | [github.com/markPHelps/fLIPT](https://pkg.go.dev/github.com/markPHelps/fLIPT@v1.62.2) | v1.62.2 |
+| 2026-12-20 11:07:19 | [github.com/sohel902833/beakon-go](https://pkg.go.dev/github.com/sohel902833/beakon-go@v0.1.0) | v0.1.0 |
+| 2026-12-20 11:09:37 | [github.com/rtgdgh/terraform-provider-k8sconnect](https://pkg.go.dev/github.com/rtgdgh/terraform-provider-k8sconnect@v0.3.9) | v0.3.9 |
+| 2026-12-20 11:09:46 | [github.com/zboya/rtmp_server](https://pkg.go.dev/github.com/zboya/rtmp_server@v0.0.0-20160722051525-b33d4b6201f4) | v0.0.0-20160722051525-b33d4b6201f4 |
+| 2026-12-20 11:09:47 | [github.com/zboya/rtmp](https://pkg.go.dev/github.com/zboya/rtmp@v0.0.0-20160429180256-3132e4f39241) | v0.0.0-20160429180256-3132e4f39241 |
+| 2026-12-20 11:10:27 | [cosy.uozi.org/cosy](https://pkg.go.dev/cosy.uozi.org/cosy@v1.26.1) | v1.26.1 |
+| 2026-12-20 11:10:47 | [github.com/MrsZ/sms](https://pkg.go.dev/github.com/MrsZ/sms@v0.0.0-20170405081532-805141646400) | v0.0.0-20170405081532-805141646400 |
+| 2026-12-20 11:10:55 | [github.com/mrsz/sms](https://pkg.go.dev/github.com/mrsz/sms@v0.0.0-20170405081532-805141646400) | v0.0.0-20170405081532-805141646400 |
+| 2026-12-20 11:11:35 | [github.com/tomurashigaraki22/watchup-go-sdk](https://pkg.go.dev/github.com/tomurashigaraki22/watchup-go-sdk@v1.1.0) | v1.1.0 |
+| 2026-12-20 11:12:35 | [github.com/kry-oss/accessboss-cli](https://pkg.go.dev/github.com/kry-oss/accessboss-cli@v1.0.0) | v1.0.0 |
+| 2026-12-20 11:12:41 | [github.com/kry-oss/awssso](https://pkg.go.dev/github.com/kry-oss/awssso@v0.4.0) | v0.4.0 |
+| 2026-12-20 11:12:46 | [github.com/kry-oss/dave-cli2](https://pkg.go.dev/github.com/kry-oss/dave-cli2@v0.4.0) | v0.4.0 |
+| 2026-12-20 11:12:55 | [github.com/mixpanel/github-actions-exporter](https://pkg.go.dev/github.com/mixpanel/github-actions-exporter@v0.0.0-20260728195751-0d91e36b581c) | v0.0.0-20260728195751-0d91e36b581c |
+| 2026-12-20 11:12:58 | [github.com/imclaren/go-flame-mp3](https://pkg.go.dev/github.com/imclaren/go-flame-mp3@v0.4.0) | v0.4.0 |
+| 2026-12-20 11:13:00 | [github.com/mixpanel/stackdriver_exporter](https://pkg.go.dev/github.com/mixpanel/stackdriver_exporter@v0.0.0-20230815092941-06624ccd270e) | v0.0.0-20230815092941-06624ccd270e |
+| 2026-12-20 11:13:14 | [github.com/SIGTERM-015/TripleAAABatteries](https://pkg.go.dev/github.com/SIGTERM-015/TripleAAABatteries@v0.2.0) | v0.2.0 |
+| 2026-12-20 11:13:21 | [github.com/sigterm-015/tripleaaabatteries](https://pkg.go.dev/github.com/sigterm-015/tripleaaabatteries@v0.2.0) | v0.2.0 |
+| 2026-12-20 11:13:35 | [sigs.k8s.io/etcdadm](https://pkg.go.dev/sigs.k8s.io/etcdadm@v1.10.4-alpha.0.20200725192138-c77db630aa24) | v1.10.4-alpha.0.20200725192138-c77db630… |
+| 2026-12-20 11:15:40 | [github.com/openshift/ARO-Installer](https://pkg.go.dev/github.com/openshift/ARO-Installer@v0.0.0-20261215191907-e41c2ff5810b) | v0.0.0-20261215191907-e41c2ff5810b |
+| 2026-12-20 11:16:22 | [github.com/openshift/aro-installer](https://pkg.go.dev/github.com/openshift/aro-installer@v0.0.0-20261215191907-e41c2ff5810b) | v0.0.0-20261215191907-e41c2ff5810b |
+| 2026-12-20 11:17:42 | [github.com/archeopternix/go-rawdevelop](https://pkg.go.dev/github.com/archeopternix/go-rawdevelop@v0.0.0-20261214220646-ab341d1905f9) | v0.0.0-20261214220646-ab341d1905f9 |
+| 2026-12-20 11:18:13 | [github.com/openshift/installer-aro-wrapper](https://pkg.go.dev/github.com/openshift/installer-aro-wrapper@v0.0.0-20261215191907-e41c2ff5810b) | v0.0.0-20261215191907-e41c2ff5810b |
+| 2026-12-20 11:18:19 | [github.com/archeopternix/go-rawstudio](https://pkg.go.dev/github.com/archeopternix/go-rawstudio@v0.0.0-20261215221820-a2ab4eec6e48) | v0.0.0-20261215221820-a2ab4eec6e48 |
+| 2026-12-20 11:20:00 | [github.com/mixpanel/external-secrets](https://pkg.go.dev/github.com/mixpanel/external-secrets@v0.3.9) | v0.3.9 |
+| 2026-12-20 11:20:06 | [github.com/openshift/oadp-must-gather](https://pkg.go.dev/github.com/openshift/oadp-must-gather@v0.0.0-20261216210405-977efe6490ec) | v0.0.0-20261216210405-977efe6490ec |
+| 2026-12-20 11:21:23 | [github.com/mixpanel/terraform-provider-warpstream](https://pkg.go.dev/github.com/mixpanel/terraform-provider-warpstream@v0.0.0-20250225163934-15814c9f86fa) | v0.0.0-20250225163934-15814c9f86fa |
+| 2026-12-20 11:22:00 | [github.com/SkipUFO/excelize/v2](https://pkg.go.dev/github.com/SkipUFO/excelize/v2@v2.1.0) | v2.1.0 |
 
 ## Data source
 
